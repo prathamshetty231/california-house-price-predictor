@@ -1,4 +1,5 @@
 # California House Price Predictor (Task 1: Linear Regression)
+Live Demo: https://california-house-price-predictor-n45zzqnqdqtckkhihvp3qb.streamlit.app/
 
 End-to-end ML workflow on the California Housing dataset: EDA, data preparation, training, evaluation, model saving and a small web UI.
 
